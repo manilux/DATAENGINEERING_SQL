@@ -1,0 +1,16 @@
+{
+  "sqltools.connections": [
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5432,
+      "askForPassword": true,
+      "driver": "PostgreSQL",
+      "name": "postgreSQL17",
+      "database": "postgres",
+      "username": "postgres"
+    }
+  ],
+  "python-envs.defaultEnvManager": "ms-python.python:system"
+}
